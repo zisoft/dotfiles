@@ -1,0 +1,21 @@
+{
+  "showHardwareCursor": true,
+  "collapseChangelog": true,
+  "defaultModel": "Qwen4-35B-A3B-4bit",
+  "defaultProvider": "omlx",
+  "defaultThinkingLevel": "high",
+  "lastChangelogVersion": "1.8.0",
+  "packages": [
+    "npm:pi-web-access",
+    "git:github.com/DietrichGebert/ponytail"
+  ],
+  "theme": "catppuccin-frappe",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+  },
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 42000,
+    "keepRecentTokens": 28000
+  }
+}
