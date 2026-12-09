@@ -22,3 +22,6 @@ require("plugins.blink")
 vim.keymap.set("n", "<leader>pu", function() vim.pack.update() end, { desc = "Update packages" })
 
 vim.cmd.colorscheme("catppuccin-frappe")
+
+vim.env.SNACKS_GHOSTTY = "true"
+
