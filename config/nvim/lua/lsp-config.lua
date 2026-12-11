@@ -5,7 +5,7 @@ vim.lsp.enable({
   "javascript",
   "jsonls",
   "lua_ls",
-  "marksman",
+  "markdown_oxide",
   "tsgo",
   "yamlls",
 })
