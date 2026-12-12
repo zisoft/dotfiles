@@ -4,7 +4,7 @@
   "defaultModel": "Qwen4-35B-A3B-4bit",
   "defaultProvider": "omlx",
   "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "1.9.0",
+  "lastChangelogVersion": "1.10.0",
   "packages": [
     "npm:pi-web-access",
     "git:github.com/DietrichGebert/ponytail"
@@ -17,5 +17,6 @@
     "enabled": true,
     "reserveTokens": 40960,
     "keepRecentTokens": 32768
-  }
+  },
+  "radiusIntroShown": true
 }
