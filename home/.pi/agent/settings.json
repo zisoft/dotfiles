@@ -1,7 +1,7 @@
 {
   "showHardwareCursor": true,
   "collapseChangelog": true,
-  "defaultModel": "Qwen4-35B-A3B-4bit",
+  "defaultModel": "Qwen4-35B-A3B-oQ4e-mtp",
   "defaultProvider": "omlx",
   "defaultThinkingLevel": "high",
   "lastChangelogVersion": "1.10.0",

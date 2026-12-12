@@ -7,8 +7,8 @@
       "authHeader": true,
       "models": [
         {
-          "id": "Qwen4-35B-A3B-4bit",
-          "name": "Qwen4-35B-A3B-4bit",
+          "id": "Qwen4-35B-A3B-oQ4e-mtp",
+          "name": "Qwen4-35B-A3B-oQ4e-mtp",
           "reasoning": true,
           "input": [
             "text",
@@ -64,65 +64,6 @@
           },
           "contextWindow": 262144,
           "maxTokens": 32768
-        },
-        {
-          "id": "Qwen3.8-27B-4bit",
-          "name": "Qwen3.8-27B-4bit",
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "thinkingLevelMap": {
-            "minimal": null,
-            "low": "low",
-            "medium": "medium",
-            "high": null,
-            "xhigh": "xhigh",
-            "max": null
-          },
-          "samplingParamsByThinkingLevel": {
-            "off": {
-              "temperature": 0.7,
-              "top_p": 0.8,
-              "top__k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 1.5,
-              "repetition_penalty": 1.05
-            },
-            "low": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            },
-            "medium": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            },
-            "xhigh": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            }
-          },
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "contextWindow": 131072,
-          "maxTokens": 8192
         }
       ]
     }
