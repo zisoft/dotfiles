@@ -7,8 +7,8 @@
       "authHeader": true,
       "models": [
         {
-          "id": "Qwen4-35B-A3B-oQ4e-mtp",
-          "name": "Qwen4-35B-A3B-oQ4e-mtp",
+          "id": "Qwen4-35B-A3B-oQ4h-mtp",
+          "name": "Qwen4-35B-A3B-oQ4h-mtp",
           "reasoning": true,
           "input": [
             "text",

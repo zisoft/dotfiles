@@ -1,7 +1,7 @@
 {
   "showHardwareCursor": true,
   "collapseChangelog": true,
-  "defaultModel": "Qwen4-35B-A3B-oQ4e-mtp",
+  "defaultModel": "Qwen4-35B-A3B-oQ4h-mtp",
   "defaultProvider": "omlx",
   "defaultThinkingLevel": "high",
   "lastChangelogVersion": "1.10.0",
@@ -11,12 +11,13 @@
   ],
   "theme": "catppuccin-frappe",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0"
   },
   "compaction": {
     "enabled": true,
     "reserveTokens": 40960,
     "keepRecentTokens": 32768
   },
-  "radiusIntroShown": true
+  "radiusIntroShown": true,
+  "hideThinkingBlock": false
 }

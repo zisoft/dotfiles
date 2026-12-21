@@ -25,8 +25,8 @@ vim.keymap.set({'n', 't'}, '<C-k>', splits.move_cursor_up)
 vim.keymap.set({'n', 't'}, '<C-l>', splits.move_cursor_right)
 
 -- resizing splits
-vim.keymap.set({'n', 't'}, '<M-h>', splits.resize_left)
-vim.keymap.set({'n', 't'}, '<M-j>', splits.resize_down)
-vim.keymap.set({'n', 't'}, '<M-k>', splits.resize_up)
-vim.keymap.set({'n', 't'}, '<M-l>', splits.resize_right)
+vim.keymap.set({'n', 't'}, '<C-M-h>', splits.resize_left)
+vim.keymap.set({'n', 't'}, '<C-M-j>', splits.resize_down)
+vim.keymap.set({'n', 't'}, '<C-M-k>', splits.resize_up)
+vim.keymap.set({'n', 't'}, '<C-M-l>', splits.resize_right)
 

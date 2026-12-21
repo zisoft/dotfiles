@@ -51,5 +51,6 @@ rex.action({
 })
 
 for key, direction in pairs({ h = 'left', j = 'down', k = 'up', l = 'right' }) do
-  rex.bind('alt+' .. key, 'smart_splits_resize', { key = 'alt+' .. key, direction = direction })
+  rex.bind('ctrl+alt+' .. key, 'smart_splits_resize', { key = 'ctrl+alt+' .. key, direction = direction })
 end
+
