@@ -33,7 +33,7 @@
       "src": "https://github.com/echasnovski/mini.align"
     },
     "mini.icons": {
-      "rev": "5d58117d176c133f4cb5585ec8cb3450881c89a0",
+      "rev": "a1cd71362cf7dbb60dd9cdcfbd3cda9665b2b4a4",
       "src": "https://github.com/echasnovski/mini.icons"
     },
     "mini.statusline": {
@@ -77,11 +77,11 @@
       "src": "https://github.com/rawnly/smart-splits-backend-rex"
     },
     "smart-splits.nvim": {
-      "rev": "3dac2b045fa6c7decd9ce0403df58eeb99397be0",
+      "rev": "f619cc883a24da346cfb4a2cbed0f734991db5df",
       "src": "https://github.com/mrjones2014/smart-splits.nvim"
     },
     "snacks.nvim": {
-      "rev": "9ee66351b56c37250c53d1f050fc767b5e6b9620",
+      "rev": "f0b53692ffae53647b2cfd2627e8d9254994fa04",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "todo-comments.nvim": {
@@ -89,7 +89,7 @@
       "src": "https://github.com/folke/todo-comments.nvim"
     },
     "tree-sitter-manager.nvim": {
-      "rev": "81d83444d3ad56f613b70510a54313b44963a868",
+      "rev": "4a9acca8f85ab3fec32f06567c15be7805dee99d",
       "src": "https://github.com/romus204/tree-sitter-manager.nvim"
     }
   }

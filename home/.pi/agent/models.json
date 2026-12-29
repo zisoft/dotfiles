@@ -22,39 +22,13 @@
             "xhigh": "xhigh",
             "max": null
           },
-          "samplingParamsByThinkingLevel": {
-            "off": {
-              "temperature": 0.7,
-              "top_p": 0.8,
-              "top__k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 1.5,
-              "repetition_penalty": 1.05
-            },
-            "low": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 20,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            },
-            "high": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 64,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            },
-            "xhigh": {
-              "temperature": 1.0,
-              "top_p": 0.95,
-              "top_k": 64,
-              "min_p": 0.0,
-              "presence_penalty": 0.0,
-              "repetition_penalty": 1.05
-            }
+          "samplingParams": {
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 64,
+            "min_p": 0.0,
+            "presence_penalty": 0.0,
+            "repetition_penalty": 1.0
           },
           "cost": {
             "input": 0,
