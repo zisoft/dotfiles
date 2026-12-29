@@ -1,10 +1,10 @@
 {
   "showHardwareCursor": true,
   "collapseChangelog": true,
-  "defaultModel": "Qwen4-35B-A3B-oQ4h-mtp",
-  "defaultProvider": "omlx",
+  "defaultModel": "mlx-community/Muse-Glimmer-1.5-30B-oQ4e",
+  "defaultProvider": "splash",
   "defaultThinkingLevel": "high",
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "packages": [
     "npm:pi-web-access",
     "git:github.com/DietrichGebert/ponytail"
@@ -19,5 +19,19 @@
     "keepRecentTokens": 32768
   },
   "radiusIntroShown": true,
-  "hideThinkingBlock": false
+  "hideThinkingBlock": false,
+  "enabledModels": [
+    "github-copilot/claude-haiku-4.5",
+    "github-copilot/claude-haiku-5.5",
+    "github-copilot/claude-sonnet-5",
+    "github-copilot/claude-sonnet-5.5",
+    "github-copilot/gemini-4-hydrogen",
+    "github-copilot/gpt-5.3-codex",
+    "github-copilot/gpt-5.6-luna",
+    "github-copilot/gpt-6-luna",
+    "github-copilot/gpt-6.1-terra",
+    "github-copilot/grok-4.7",
+    "splash/Jundot/Qwen4-35B-A3B-oQ4h-mtp",
+    "splash/mlx-community/Muse-Glimmer-1.5-30B-oQ4e"
+  ]
 }

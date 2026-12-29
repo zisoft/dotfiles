@@ -17,7 +17,7 @@
       "src": "https://github.com/smart-splits-nvim/backend-tmux"
     },
     "blink.cmp": {
-      "rev": "548789e0c5c799405d78fca3c89b2f855c1e5d10",
+      "rev": "450825b13c2a0053ce045c7401593e55343aa8db",
       "src": "https://github.com/saghen/blink.cmp"
     },
     "blink.lib": {
@@ -45,7 +45,7 @@
       "src": "https://github.com/echasnovski/mini.surround"
     },
     "nvim": {
-      "rev": "df22a7035ee14966a4d3ed0af104d302d3c73a30",
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
       "src": "https://github.com/catppuccin/nvim"
     },
     "nvim-dap": {
@@ -73,7 +73,7 @@
       "src": "https://github.com/nvim-lua/plenary.nvim"
     },
     "smart-splits-backend-rex": {
-      "rev": "13950be0566162a54d8e5225dadf6de2399e2ea4",
+      "rev": "66b483d6b04adddc0dc6341adb81396c64e8f1d5",
       "src": "https://github.com/rawnly/smart-splits-backend-rex"
     },
     "smart-splits.nvim": {
@@ -81,7 +81,7 @@
       "src": "https://github.com/mrjones2014/smart-splits.nvim"
     },
     "snacks.nvim": {
-      "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
+      "rev": "9ee66351b56c37250c53d1f050fc767b5e6b9620",
       "src": "https://github.com/folke/snacks.nvim"
     },
     "todo-comments.nvim": {
